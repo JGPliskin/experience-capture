@@ -35,8 +35,9 @@ The lesson was not "remember this exact PPTX bug." The reusable pattern was:
 
 ```text
 experience-capture/
-  SKILL.md       # Main skill instructions
-  REFERENCE.md   # Templates, promotion rules, examples
+  SKILL.md              # Main skill instructions
+  references/
+    REFERENCE.md        # Templates, promotion rules, examples
 README.md        # This bilingual overview
 ```
 
@@ -64,6 +65,8 @@ Use this skill when:
 
 - finishing a substantial development session with reusable lessons
 - the user finds a bug after the agent claimed completion
+- the user says remember, record, retrospective, "记住", "记录一下", "复盘", or "下次别再"
+- the agent hits and resolves a non-trivial coding, tool, generation, or validation issue
 - a non-trivial test failure reveals a wrong assumption
 - automated checks pass but real-world/manual validation fails
 - the user asks to record lessons, experience, retrospective, or a post-session summary
@@ -110,7 +113,7 @@ After a user-found bug, non-trivial validation miss, or large session with reusa
 ## Files
 
 - [Skill instructions](experience-capture/SKILL.md)
-- [Reference templates and examples](experience-capture/REFERENCE.md)
+- [Reference templates and examples](experience-capture/references/REFERENCE.md)
 
 ---
 
@@ -153,8 +156,9 @@ After a user-found bug, non-trivial validation miss, or large session with reusa
 
 ```text
 experience-capture/
-  SKILL.md       # skill 主说明
-  REFERENCE.md   # 模板、promotion 规则、示例
+  SKILL.md              # skill 主说明
+  references/
+    REFERENCE.md        # 模板、promotion 规则、示例
 README.md        # 当前中英文说明
 ```
 
@@ -182,6 +186,8 @@ npx skills add JGPliskin/experience-capture@experience-capture
 
 - 一个较大的开发 session 结束，并且有可复用经验
 - 用户在 agent 声称完成后发现 bug
+- 用户说记住、记录一下、复盘、下次别再，或类似表达
+- agent 自己在写代码、调用工具、生成文件或验证时解决了非平凡问题
 - 非平凡测试失败暴露了错误假设
 - 自动化测试通过，但真实工具/人工验收失败
 - 用户要求记录经验、复盘、教训、session 总结
@@ -228,4 +234,4 @@ After a user-found bug, non-trivial validation miss, or large session with reusa
 ## 文件链接
 
 - [Skill 主说明](experience-capture/SKILL.md)
-- [模板和示例](experience-capture/REFERENCE.md)
+- [模板和示例](experience-capture/references/REFERENCE.md)
